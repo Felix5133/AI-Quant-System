@@ -1,0 +1,14 @@
+data/
+reports/
+experiments/
+.deps/
+.wheels/
+*.whl
+.venv/
+.env*
+__pycache__/
+.pytest_cache/
+*.egg-info/
+
+# Local command transcripts
+/docs/LOGS/*.txt
